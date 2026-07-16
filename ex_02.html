@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex 02</title>
+</head>
+<body>
+    <h1>Pares</h1><br>
+    <button onclick="pares()">S2 pares</button><br>
+    <div id="div_msg"></div>
+</body>
+</html>
+<script>
+    function pares(){
+        for (let numero = 0; numero <= 100 ; numero++) {
+            if (numero % 2 == 0) {
+                div_msg.innerHTML += `${numero}<br>`  
+            } 
+        } 
+    }
+</script>

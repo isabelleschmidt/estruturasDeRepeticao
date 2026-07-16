@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex 10</title>
+</head>
+<body>
+    <h1>Carona</h1><br>
+Insira quantas pessoas vão entrar no carro: <input type="number" id="ipt_pessoas"><br>
+<button onclick="carona()">#PartiuCarona</button><br>
+ <div id="div_msg"></div>
+</body>
+</html>
+<script>
+    function carona(){
+    let pessoas = Number(ipt_pessoas.value);
+    div_msg.innerHTML = "";
+        for (let i = 1; i <= pessoas; i++) {
+        if (i <= 5) {
+        if (i == 1) {
+   div_msg.innerHTML += `Entrou o ${i}º passageiro (que é o(a) motorista)<br>`;
+    } else {
+   div_msg.innerHTML += `Entrou o ${i}º passageiro<br>`;
+    }
+   } else {
+        div_msg.innerHTML += `O ${i}º passageiro terá que esperar!<br>`;
+        }
+      }
+    }
+</script>

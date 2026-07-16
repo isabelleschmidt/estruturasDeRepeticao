@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex 09</title>
+</head>
+<body>
+    <h2>Tabuada</h2><br>
+Insira a tabuada: <select id="sel_tabuada">
+    <option value="2">2</option>
+    <option value="3">3</option>
+    <option value="4">4</option>
+    <option value="5">5</option>
+    <option value="6">6</option>
+    <option value="7">7</option>
+    <option value="8">8</option>
+    <option value="9">9</option>
+    </select><br><br>
+    Insira um número: <input type="number" id="ipt_limite"><br><br>
+    <button onclick="verTabuada()">Ver Tabuada</button><br>
+    <div id="div_msg"></div>
+</body>
+</html>
+<script>
+function verTabuada(){
+    let tabuada = Number(sel_tabuada.value);
+    let limite = Number(ipt_limite.value);
+    div_msg.innerHTML = ""; 
+    for (let i = 1; i <= limite; i++) {
+    let resultado = tabuada * i;
+    let cor = (i % 2 == 0) ? "blue" : "red";
+    div_msg.innerHTML += `<span style="color:${cor}">${tabuada} x ${i} = ${resultado}</span><br>`;
+   }
+    }
+</script>

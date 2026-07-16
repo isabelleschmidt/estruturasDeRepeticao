@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ex 13</title>
+</head>
+<body>
+    <h1>Café com Leite</h1><br>
+    Quantas xícaras de café com leite você já tomou na vida: <input type="number" id="ipt_xicaras"><br>
+    <button onclick="verQuantidade()">Ver a quantidade</button><br>
+    <div id="div_msg"></div>
+</body>
+</html>
+<script>
+    function verQuantidade(){
+        let xicaras = Number(ipt_xicaras.value);
+        let leite = xicaras * 1;
+        let cafe = xicaras * 2;
+        div_msg.innerHTML = `${leite} colheres de leite em pó<br>${cafe} colheres de café`;
+    }
+</script>

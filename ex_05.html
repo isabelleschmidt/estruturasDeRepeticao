@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex 05</title>
+</head>
+<body>
+    <h1>Múltiplos de 7</h1><br>
+    Insira um número: <input type="number" id="ipt_numero"><br>
+    <button onclick="viva()">Viva o 7</button><br>
+    <div id="div_msg"></div>
+</body>
+</html>
+<script>
+    function viva(){
+        let numero = Number(ipt_numero.value);
+        for (let i = 0; i <= numero; i++) {
+            if (i % 7 == 0) {
+                div_msg.innerHTML += `<br>${i}`
+            }
+        }
+    }
+</script>

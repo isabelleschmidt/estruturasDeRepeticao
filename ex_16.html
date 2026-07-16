@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ex 16</title>
+</head>
+<body>
+    <h1>Um elefante incomoda muita gente</h1><br>
+    Insira a quantidade de elefantes: <input type="number" id="ipt_elefantes"><br>
+    <button onclick="atazanar()">Atazanar a médium</button><br>
+    <div id="div_msg"></div>
+</body>
+</html>
+<script>
+    function atazanar(){
+        let elefantes = Number(ipt_elefantes.value);
+        div_msg.innerHTML = "";
+        if (elefantes == 1) {
+            div_msg.innerHTML = `1 elefante incomoda muita gente!<br>`;
+            return;
+        }
+        for (let i = 2; i <= elefantes; i++) {
+            let incomodam = "";
+            for (let contando = 1;  contando <= contando ; contando++) {
+                incomodam += "incomodam, ";
+            }
+            div_msg.innerHTML += `1 elefante incomoda muita gente!<br>`;
+            div_msg.innerHTML += `${i} elefantes, ${incomodam}muito mais!<br><br>`;
+        }
+    }
+</script>

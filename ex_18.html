@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ex 18</title>
+</head>
+<body>
+    <h1>Acompanhar Grana (com bônus)</h1><br>
+    Quantos depósitos você fez: <input type="number" id="ipt_depositos"><br>
+    Valor de cada depósito: <input type="number" id="ipt_valor"><br>
+    <button onclick="acompanhar()">Acompanhar grana</button><br>
+    <div id="div_msg"></div>
+</body>
+</html>
+<script>
+function acompanhar(){
+  let depositos = Number(ipt_depositos.value);
+  let valor = Number(ipt_valor.value);
+  let total = 0;
+  div_msg.innerHTML = "";
+  for (let mes = 1; mes <= depositos; mes++) {
+  total += valor;
+  let moeda = "";
+   if (mes % 3 == 0) {
+   let bonus = total * 0.01;
+   total += bonus;
+    moeda = "💰";
+    }
+  div_msg.innerHTML += `${mes}º Mês: R$ ${total.toFixed(2)}${moeda}<br>`;
+   }
+ div_msg.innerHTML += `<br>Total guardado: R$${total.toFixed(2)}`;
+    }
+</script>

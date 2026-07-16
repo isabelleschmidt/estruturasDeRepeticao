@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ex 20</title>
+</head>
+<body>
+    <h1>Fases da Vida</h1><br>
+    Informe sua idade: <input type="number" id="ipt_idade" oninput="mostrarFases()"><br>
+    <div id="div_msg"></div>
+</body>
+</html>
+<script>
+    function mostrarFases(){
+        let idade = Number(ipt_idade.value);
+        div_msg.innerHTML = "";
+        for (let i = 0; i <= idade; i++) {
+          let resultado = "";
+            if (i <= 4) {
+            resultado = "Primeira Infância";
+        } else if (i <= 6) {
+         resultado = "Pré-escolar";
+       } else if (i <= 10) {
+          resultado = "Segunda Infância";
+            } else if (i <= 18) {
+                resultado = "Adolescência";
+         } else if (i <= 50) {
+           resultado = "Adulto";
+     } else if (i <= 100) {
+          resultado = "Melhor Idade";
+          } else {
+            resultado = "Matusalém";
+            }
+            div_msg.innerHTML += `${i} anos (${resultado})<br>`;
+        }
+    }
+</script>

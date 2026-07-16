@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex 07</title>
+</head>
+<body>
+    <h2>pares s2</h2><br>
+   insira o início do intervalo: <input type="number" id="ipt_inicio"><br><br>
+    insira o fim do intervalo: <input type="number" id="ipt_fim"><br><br>
+    <button onclick="pares()">s2 pares</button><br>
+    <div id="div_msg"></div> 
+</body>
+</html>
+<script>
+    function pares(){
+        let inicio = Number(ipt_inicio.value);
+        let fim = Number(ipt_fim.value);
+
+        for (let i = inicio; i <= fim; i++) {
+            if (i % 2 == 0 ) {
+                div_msg.innerHTML += `${i}<br>`
+            } 
+        }
+    }
+</script>

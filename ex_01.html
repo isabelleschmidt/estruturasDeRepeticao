@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex 01</title>
+</head>
+<body>
+    <h1>Amor insano</h1><br>
+    Insira o nome da pessoa que você mais ama na vida: <input type="text" id="ipt_nome"><br>
+    O quanto você a ama? <input type="number" id="ipt_quanto"><br>
+    <button onclick="expressar()">Expressar Amor</button><br>
+    <div id="div_msg"></div>
+</body>
+</html>
+<script>
+    function expressar(){
+        let nome = ipt_nome.value;
+        let qtd = Number(ipt_quanto.value);
+
+        for (let i = 0; i < qtd; i++) {
+            div_msg.innerHTML += `${nome} eu te amo! nunca se esqueça disso!<br>` 
+            
+        }
+    }
+</script>

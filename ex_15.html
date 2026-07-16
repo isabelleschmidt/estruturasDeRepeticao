@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ex 15</title>
+</head>
+<body>
+    <h1>Rotina Mensal</h1><br>
+    Insira de quantos dias você faz musculação: <input type="number" id="ipt_intervalo"><br>
+    <button onclick="rotina()">Exibir rotina mensal</button><br>
+    <div id="div_msg"></div>
+</body>
+</html>
+<script>
+    function rotina(){
+        let intervalo = Number(ipt_intervalo.value);
+        div_msg.innerHTML = "";
+        for (let dia = 1; dia <= 30; dia++) {
+      if ((dia - 1) % intervalo == 0) {
+         div_msg.innerHTML += `Dia ${dia} - Musculação<br>`;
+          } else {
+       div_msg.innerHTML += `Dia ${dia} - Comer, dormir etc<br>`;
+         }
+       }
+    }
+</script>
